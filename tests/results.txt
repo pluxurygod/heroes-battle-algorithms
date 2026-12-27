@@ -1,0 +1,13 @@
+PASS: preset: priority, tie, budget, 11/type, unique positions, copy
+PASS: preset: small/negative/large budgets
+PASS: targets: both directions, gap, corpse, empty
+PASS: path: diagonals, endpoints, obstacle, dead, unreachable, same cell, bounds
+PASS: battle: order, alternation, remove killed, log, termination
+PASS: battle: no action and empty army
+ALL 6 test groups passed.
+LOADED: programs.GeneratePresetImpl
+LOADED: programs.SuitableForAttackUnitsFinderImpl
+LOADED: programs.UnitTargetPathFinderImpl
+LOADED: programs.SimulateBattleImpl
+PASS: Real game's knight programs complete battle; actions=11, winner=player
+GUI launch on headless environment (Java 21): GLFW_PLATFORM_UNAVAILABLE / Unable to initialize GLFW; visual output not verified.
